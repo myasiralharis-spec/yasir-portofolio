@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Yasir Al Haris — AI Creative Director &amp; Scriptwriter</title>
+  <meta name="description" content="Bilingual Portfolio of Muhamad Yasir Al Haris (@babeh_yasir) — AI Creative Director & Scriptwriter with 12+ years of storytelling experience." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            obsidian: '#09090B',
+            charcoal: '#111114',
+            slateCard: '#16161A',
+            offwhite: '#FAFAFA',
+            zincMuted: '#A1A1AA',
+            zincSubtle: '#71717A',
+            violetStudio: '#7C3AED',
+            amberStudio: '#D97706',
+          },
+          backgroundImage: {
+            'studio-glow': 'radial-gradient(circle at 50% 0%, rgba(124, 58, 237, 0.14) 0%, rgba(217, 119, 6, 0.05) 40%, rgba(9, 9, 11, 0) 75%)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #09090B;
+      color: #FAFAFA;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background-color: rgba(124, 58, 237, 0.35);
+      color: #FAFAFA;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272A;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7C3AED;
+    }
+
+    .glass-nav {
+      background: rgba(9, 9, 11, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .work-card {
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(124, 58, 237, 0.45);
+      box-shadow: 0 22px 44px -20px rgba(0, 0, 0, 0.85), 0 0 28px -8px rgba(124, 58, 237, 0.18);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-offwhite antialiased">
+
+  <!-- Sticky Navigation Header -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-lg bg-white/[0.04] border border-white/15 flex items-center justify-center text-xs font-extrabold tracking-widest text-violet-400 group-hover:border-violet-400/60 transition-colors">
+          MYA
+        </div>
+        <div>
+          <span class="block text-sm font-bold tracking-tight text-offwhite leading-none">Muhamad Yasir Al Haris</span>
+          <span class="block text-[11px] text-zincMuted mt-1">AI Creative Director &amp; Scriptwriter</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-xs font-medium text-zincMuted">
+        <a href="#works" class="hover:text-offwhite transition-colors">Selected Works / Karya</a>
+        <a href="#pipeline" class="hover:text-offwhite transition-colors">Workflow / Alur Kerja</a>
+        <a href="#experience" class="hover:text-offwhite transition-colors">Experience / Pengalaman</a>
+        <a href="#contact" class="hover:text-offwhite transition-colors">Contact / Kontak</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="copyLinkBtn" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium text-zincMuted hover:text-offwhite bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 transition-all">
+          <svg class="w-3.5 h-3.5 text-violet-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+          </svg>
+          <span id="copyLinkLabel">Copy Link</span>
+        </button>
+
+        <a href="https://wa.me/6285117631121?text=Halo%20Mas%20Yasir%2C%20saya%20sudah%20melihat%20portofolio%20AI%20Creative%20Director%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold tracking-wide bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white transition-all">
+          <span>WhatsApp</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="bg-studio-glow pt-28 sm:pt-36 pb-20">
+
+    <!-- 1. HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-16">
+        <div class="lg:col-span-7">
+        <!-- Status Pill -->
+        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 mb-7">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-zincMuted">
+            AI Creative Director &bull; Scriptwriter &bull; Visual Storyteller
+          </span>
+        </div>
+
+        <!-- Bilingual Main Headline -->
+        <h1 class="text-4xl sm:text-6xl lg:text-[4.1rem] font-extrabold tracking-tight text-offwhite leading-[1.08] mb-4">
+          12+ Years of Storytelling Meets <span class="font-serif italic font-normal text-violet-400">Generative AI.</span>
+        </h1>
+        <p class="text-lg sm:text-2xl font-medium text-zincMuted leading-snug mb-8">
+          Pengalaman 12+ Tahun di Dunia Cerita &amp; TV, Kini Berpadu dengan Produksi Video AI.
+        </p>
+
+        <!-- Bilingual Lead Description -->
+        <div class="space-y-3 max-w-3xl mb-10 border-l-2 border-violet-500/50 pl-4 sm:pl-6">
+          <p class="text-base sm:text-lg text-offwhite/90 leading-relaxed">
+            Directing national campaigns, cultural event visuals, vertical AI dramas, and high-converting commercial videos from concept to final render.
+          </p>
+          <p class="text-sm sm:text-base text-zincMuted leading-relaxed">
+            Menyutradarai kampanye nasional, visual panggung acara budaya, drama vertikal AI, hingga video iklan produk dari ide cerita sampai hasil akhir.
+          </p>
+        </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+            <a href="#works" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white font-bold text-sm transition-all shadow-lg shadow-black/40">
+              <span>Watch AI Works / Lihat Karya AI</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+              </svg>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1AgtuZnW_Mnn7obL96IZhJ-LAU2rnFIAf?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] text-offwhite border border-white/15 font-semibold text-sm transition-all">
+              <span>Commercial Visuals Drive / Folder Karya Komersial</span>
+              <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Column -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-sm sm:max-w-md">
+            <div class="absolute -inset-2 rounded-[2rem] bg-gradient-to-tr from-violet-600/25 via-transparent to-amber-500/20 blur-xl pointer-events-none"></div>
+            <div class="relative rounded-3xl overflow-hidden bg-charcoal border border-white/15 shadow-2xl">
+              <img src="./yasir-profile.jpg" alt="Muhamad Yasir Al Haris — AI Creative Director & Scriptwriter" class="w-full aspect-[4/5] object-cover object-top" />
+              <div class="p-4 sm:p-5 bg-obsidian/90 backdrop-blur-md border-t border-white/10 flex items-center justify-between gap-3">
+                <div>
+                  <p class="text-sm font-bold text-offwhite">Muhamad Yasir Al Haris</p>
+                  <p class="text-xs text-zincMuted">@babeh_yasir &bull; Cirebon &amp; Yogyakarta</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shrink-0">
+                  Available
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bilingual Key Metrics -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-white/10">
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08]">
+          <div class="text-2xl sm:text-3xl font-extrabold text-offwhite mb-2">12+ Years</div>
+          <p class="text-sm text-offwhite/90 font-medium">TV &amp; Digital Creative Direction</p>
+          <p class="text-xs text-zincMuted mt-1">Pengalaman di TV Nasional &amp; Agensi Digital</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08]">
+          <div class="text-2xl sm:text-3xl font-extrabold text-offwhite mb-2">300+ Scripts</div>
+          <p class="text-sm text-offwhite/90 font-medium">Broadcast Series, Ads &amp; Vertical Dramas</p>
+          <p class="text-xs text-zincMuted mt-1">Naskah Sinetron, Iklan &amp; Drama Vertikal</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08]">
+          <div class="text-2xl sm:text-3xl font-extrabold text-offwhite mb-2">Full AI Pipeline</div>
+          <p class="text-sm text-offwhite/90 font-medium">From Storyboard to 4K Commercial Render</p>
+          <p class="text-xs text-zincMuted mt-1">Dari Konsep Cerita hingga Render Video Akhir</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CURATED AI VIDEO & CREATIVE WORKS -->
+    <section id="works" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 border-t border-white/[0.08]">
+      <!-- Section Heading -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400 block mb-2">
+            Curated Google Drive Archive
+          </span>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-offwhite">
+            Selected <span class="font-serif italic font-normal text-violet-400">AI Video Works</span>
+          </h2>
+          <p class="text-base sm:text-lg text-zincMuted mt-2">
+            Karya Video AI &amp; Arahan Kreatif Pilihan
+          </p>
+        </div>
+
+        <div class="max-w-md space-y-1">
+          <p class="text-sm text-offwhite/90">
+            Click any project to watch the embedded preview directly or open the source file on Google Drive.
+          </p>
+          <p class="text-xs text-zincMuted">
+            Klik kartu proyek untuk memutar video langsung di layar atau membuka file aslinya di Google Drive.
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Category Filters -->
+      <div id="filterBar" class="flex flex-wrap items-center gap-2 sm:gap-2.5 mb-10" role="tablist" aria-label="Filter Portfolio Categories">
+        <button type="button" data-category="all" class="cat-btn active px-4 py-2.5 rounded-xl text-xs font-semibold bg-offwhite text-obsidian border border-offwhite transition-all">
+          All / Semua (10)
+        </button>
+        <button type="button" data-category="commercial-visuals" class="cat-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.04] text-zincMuted hover:text-offwhite border border-white/10 transition-all">
+          Global Commercial Visuals / Visual Komersial Global (4)
+        </button>
+        <button type="button" data-category="national" class="cat-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.04] text-zincMuted hover:text-offwhite border border-white/10 transition-all">
+          National &amp; Event Visuals / Acara &amp; Nasional
+        </button>
+        <button type="button" data-category="drama" class="cat-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.04] text-zincMuted hover:text-offwhite border border-white/10 transition-all">
+          Vertical AI Drama / Drama Vertikal
+        </button>
+        <button type="button" data-category="parody" class="cat-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.04] text-zincMuted hover:text-offwhite border border-white/10 transition-all">
+          AI Parody &amp; Series / Serial &amp; Parodi
+        </button>
+        <button type="button" data-category="commercial" class="cat-btn px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.04] text-zincMuted hover:text-offwhite border border-white/10 transition-all">
+          Commercial &amp; Affiliate / Iklan Produk
+        </button>
+      </div>
+
+      <!-- Works Grid -->
+      <div id="worksGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- 3. CREATIVE DIRECTION WORKFLOW -->
+    <section id="pipeline" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 border-t border-white/[0.08]">
+      <div class="mb-12 max-w-3xl">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-violet-400 block mb-2">
+          How I Direct AI Productions
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-offwhite">
+          Creative Direction <span class="font-serif italic font-normal text-amber-400">Workflow</span>
+        </h2>
+        <p class="text-base sm:text-lg text-zincMuted mt-2">
+          Alur Kerja Penyutradaraan &amp; Produksi Video AI
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Step 1 -->
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08] flex flex-col justify-between">
+          <div>
+            <span class="font-serif italic text-3xl text-amber-400 block mb-4">01</span>
+            <h3 class="text-base font-bold text-offwhite">Story &amp; Hook Scripting</h3>
+            <p class="text-xs font-medium text-violet-400 mt-0.5 mb-3">Penulisan Naskah &amp; Hook</p>
+            <p class="text-sm text-offwhite/85 leading-relaxed mb-2">
+              Crafting strong 3-second opening hooks and clear narrative pacing rooted in TV scriptwriting.
+            </p>
+            <p class="text-xs text-zincMuted leading-relaxed">
+              Merancang pembuka video yang kuat dan alur cerita yang enak ditonton berdasarkan pengalaman menulis skenario TV.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08] flex flex-col justify-between">
+          <div>
+            <span class="font-serif italic text-3xl text-amber-400 block mb-4">02</span>
+            <h3 class="text-base font-bold text-offwhite">Character &amp; Visual Locking</h3>
+            <p class="text-xs font-medium text-violet-400 mt-0.5 mb-3">Kunci Konsistensi Karakter</p>
+            <p class="text-sm text-offwhite/85 leading-relaxed mb-2">
+              Building multi-angle character sheets and structured prompts so faces, outfits, and products stay consistent.
+            </p>
+            <p class="text-xs text-zincMuted leading-relaxed">
+              Membuat referensi wajah, pakaian, dan produk dari berbagai sudut agar tidak berubah-ubah antar adegan.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08] flex flex-col justify-between">
+          <div>
+            <span class="font-serif italic text-3xl text-amber-400 block mb-4">03</span>
+            <h3 class="text-base font-bold text-offwhite">AI Video &amp; Scene Synthesis</h3>
+            <p class="text-xs font-medium text-violet-400 mt-0.5 mb-3">Produksi Adegan Video AI</p>
+            <p class="text-sm text-offwhite/85 leading-relaxed mb-2">
+              Directing camera angles, lighting, and motion across generative video models for cinematic realism.
+            </p>
+            <p class="text-xs text-zincMuted leading-relaxed">
+              Mengatur sudut kamera, pencahayaan, dan gerakan di berbagai platform AI agar hasilnya terlihat sinematik.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="p-6 rounded-2xl bg-charcoal/90 border border-white/[0.08] flex flex-col justify-between">
+          <div>
+            <span class="font-serif italic text-3xl text-amber-400 block mb-4">04</span>
+            <h3 class="text-base font-bold text-offwhite">Voice, Sound &amp; Final Edit</h3>
+            <p class="text-xs font-medium text-violet-400 mt-0.5 mb-3">Pengisian Suara &amp; Editing Akhir</p>
+            <p class="text-sm text-offwhite/85 leading-relaxed mb-2">
+              Combining natural AI voiceovers, dramatic sound design, and crisp pacing ready for broadcast or social media.
+            </p>
+            <p class="text-xs text-zincMuted leading-relaxed">
+              Menggabungkan narasi suara yang natural, efek suara dramatis, dan editing rapi yang siap tayang.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCE & BACKGROUND -->
+    <section id="experience" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 border-t border-white/[0.08]">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400 block mb-2">
+            Career Track Record
+          </span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-offwhite">
+            Professional <span class="font-serif italic font-normal text-violet-400">Experience</span>
+          </h2>
+          <p class="text-base sm:text-lg text-zincMuted mt-1">
+            Rekam Jejak &amp; Pengalaman Kerja
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/10 text-xs">
+          <span class="block font-semibold text-offwhite">S1 Sastra Indonesia — Universitas Gadjah Mada (UGM)</span>
+          <span class="block text-zincMuted mt-0.5">Bachelor of Indonesian Literature, Gadjah Mada University</span>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <!-- Item 1 -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-charcoal/80 border border-white/[0.08] flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <h3 class="text-lg font-bold text-offwhite">AI Creative Director &amp; Scriptwriter</h3>
+            <p class="text-sm text-offwhite/90">
+              Leading generative AI video campaigns for national institutions, cultural events, and commercial brands (Kemenag RI, PARBI, and commercial clients).
+            </p>
+            <p class="text-xs text-zincMuted">
+              Memimpin produksi kampanye video AI untuk instansi nasional, visual acara budaya, dan brand komersial.
+            </p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-violet-500/15 text-violet-300 border border-violet-500/30 shrink-0 self-start md:self-center">
+            2024 &ndash; Present
+          </span>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-charcoal/80 border border-white/[0.08] flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <h3 class="text-lg font-bold text-offwhite">Creative Director — Trusmi Group &amp; KipasKipas</h3>
+            <p class="text-sm text-offwhite/90">
+              Directed vertical AI drama series (@dramaningrat for Rumah Ningrat), brand storytelling, and social-first video ecosystems.
+            </p>
+            <p class="text-xs text-zincMuted">
+              Menyutradarai serial drama vertikal AI (@dramaningrat untuk Rumah Ningrat), kampanye brand, dan ekosistem konten digital.
+            </p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/[0.04] text-zincMuted border border-white/10 shrink-0 self-start md:self-center">
+            2024 &ndash; 2026
+          </span>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-charcoal/80 border border-white/[0.08] flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <h3 class="text-lg font-bold text-offwhite">Creative Executive — GoPlay &amp; Everywhere.id</h3>
+            <p class="text-sm text-offwhite/90">
+              Developed original digital shows, live interactive formats, and creator-led video programming.
+            </p>
+            <p class="text-xs text-zincMuted">
+              Mengembangkan program hiburan digital orisinal, tayangan interaktif langsung, dan konten kreator.
+            </p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/[0.04] text-zincMuted border border-white/10 shrink-0 self-start md:self-center">
+            2020 &ndash; 2023
+          </span>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-charcoal/80 border border-white/[0.08] flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <h3 class="text-lg font-bold text-offwhite">TV &amp; Sinetron Scriptwriter — Trans TV, MNC Pictures, Sinemart</h3>
+            <p class="text-sm text-offwhite/90">
+              Wrote and assisted in directing national television dramas, reality shows, and 300+ serialized stories.
+            </p>
+            <p class="text-xs text-zincMuted">
+              Menulis skenario dan membantu penyutradaraan sinetron TV nasional, program realitas, serta 300+ judul cerita bersambung.
+            </p>
+          </div>
+          <span class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white/[0.04] text-zincMuted border border-white/10 shrink-0 self-start md:self-center">
+            2012 &ndash; 2019
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT & COLLABORATION FOOTER -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 sm:pt-24 border-t border-white/[0.08]">
+      <div class="rounded-3xl bg-charcoal border border-white/15 p-8 sm:p-12 lg:p-14 relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-violet-600/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-3">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400 block">
+              Direct Collaboration / Kolaborasi Langsung
+            </span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-offwhite leading-tight">
+              Let's Build Your Next <span class="font-serif italic font-normal text-violet-400">AI Video Project.</span>
+            </h2>
+            <p class="text-lg sm:text-xl font-medium text-zincMuted">
+              Mari Wujudkan Proyek Video &amp; Kampanye AI Anda Berikutnya.
+            </p>
+            <p class="text-sm text-zincMuted max-w-xl pt-2 leading-relaxed">
+              Available for AI Creative Director roles, brand campaigns, vertical drama series, and event visuals. / Tersedia untuk posisi AI Creative Director, kampanye brand, serial drama vertikal, dan visual acara.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-3">
+            <a href="https://wa.me/6285117631121?text=Halo%20Mas%20Yasir%2C%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20proyek%20AI%20Creative%20Director." target="_blank" rel="noopener noreferrer" class="w-full px-6 py-4 rounded-xl bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white font-bold text-sm flex items-center justify-between transition-all">
+              <span>WhatsApp: +62 851-1763-1121</span>
+              <span>&nearr;</span>
+            </a>
+
+            <a href="mailto:myasialharis@gmail.com?subject=AI%20Creative%20Director%20Inquiry" class="w-full px-6 py-3.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 text-offwhite font-medium text-sm flex items-center justify-between transition-all">
+              <span>Email: myasialharis@gmail.com</span>
+              <span class="text-xs text-zincMuted">Send Email</span>
+            </a>
+
+            <div class="grid grid-cols-2 gap-3">
+              <a href="https://instagram.com/babeh_yasir" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 text-xs font-medium text-zincMuted hover:text-offwhite flex items-center justify-between transition-all">
+                <span>IG: @babeh_yasir</span>
+                <span>&nearr;</span>
+              </a>
+              <a href="https://instagram.com/ba.bun" target="_blank" rel="noopener noreferrer" class="px-4 py-3 rounded-xl bg-white/[0.03] hover:bg-white/[0.08] border border-white/10 text-xs font-medium text-zincMuted hover:text-offwhite flex items-center justify-between transition-all">
+                <span>IG: @ba.bun</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="mt-12 pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zincSubtle">
+        <p>&copy; 2026 Muhamad Yasir Al Haris. All Rights Reserved.</p>
+        <p>AI Creative Director &bull; Scriptwriter &bull; Yogyakarta, Indonesia</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- INTERACTIVE VIDEO PREVIEW MODAL -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/85 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modalTitleEn">
+    <div class="relative w-full max-w-4xl rounded-3xl bg-charcoal border border-white/15 shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+      <!-- Modal Header -->
+      <div class="px-5 sm:px-8 py-5 border-b border-white/10 flex items-start justify-between gap-4">
+        <div>
+          <span id="modalBadge" class="inline-block px-2.5 py-1 rounded-md text-[11px] font-semibold bg-violet-500/15 text-violet-300 border border-violet-500/30 mb-2">
+            Category
+          </span>
+          <h3 id="modalTitleEn" class="text-lg sm:text-2xl font-bold text-offwhite leading-snug">
+            Project Title
+          </h3>
+          <p id="modalTitleId" class="text-xs sm:text-sm text-zincMuted mt-0.5">
+            Judul Proyek
+          </p>
+        </div>
+
+        <button id="closeModalBtn" type="button" class="p-2.5 rounded-xl bg-white/[0.05] hover:bg-white/[0.12] text-zincMuted hover:text-offwhite border border-white/10 transition-colors shrink-0" aria-label="Close Video Player">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Scrollable Content -->
+      <div class="p-5 sm:p-8 overflow-y-auto space-y-6">
+        <!-- Responsive 16:9 Iframe Container -->
+        <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-obsidian border border-white/10">
+          <iframe id="driveIframe" src="" class="absolute inset-0 w-full h-full border-0" allow="autoplay; fullscreen" allowfullscreen title="Google Drive Video Preview"></iframe>
+        </div>
+
+        <!-- Bilingual Description inside Modal -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 sm:p-5 rounded-2xl bg-obsidian/80 border border-white/[0.07]">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400 block mb-1">Creative Direction (EN)</span>
+            <p id="modalDescEn" class="text-xs sm:text-sm text-offwhite/90 leading-relaxed"></p>
+          </div>
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-violet-400 block mb-1">Arahan Kreatif (ID)</span>
+            <p id="modalDescId" class="text-xs sm:text-sm text-zincMuted leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Extra Resources / Secondary Links if available -->
+        <div id="modalExtraLinks" class="hidden flex-wrap items-center gap-3"></div>
+      </div>
+
+      <!-- Modal Footer Fallback Actions -->
+      <div class="px-5 sm:px-8 py-4 bg-obsidian border-t border-white/10 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+        <p class="text-xs text-zincMuted">
+          If the player is blocked by browser privacy settings, open directly in Drive. / Jika video tidak muncul, buka langsung di Drive.
+        </p>
+        <a id="modalDriveBtn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white font-bold text-xs tracking-wide transition-all shrink-0">
+          <span>Open in Google Drive / Buka di Drive</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Confirmation Toast -->
+  <div id="copyToast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-charcoal border border-violet-500/50 text-xs font-medium text-offwhite shadow-2xl">
+    <span class="w-2 h-2 rounded-full bg-violet-400"></span>
+    <span>Portfolio link copied / Tautan portofolio disalin.</span>
+  </div>
+
+  <!-- Interactive Script -->
+  <script>
+    const aiWorks = [
+      {
+        id: 'hospitality-glamping-visuals',
+        category: 'commercial-visuals',
+        badgeEn: 'Luxury Hospitality & Glamping AI',
+        badgeId: 'Visual Komersial Glamping & Resort',
+        format: 'Commercial Photo & Carousel',
+        isFolderOnly: true,
+        titleEn: 'Global Glamping & Boutique Retreats — Commercial Visual Suite',
+        titleId: 'Koleksi Visual Komersial Glamping & Boutique Resort Internasional',
+        descEn: 'Photorealistic AI commercial photography and social media carousels crafted for boutique eco-retreats and glamping resorts—including The Retreat on the Hill, Udoscape Eco-Glamping, On The Rocks, Bellfire in the Catskills, and Great Langdale Glamping.',
+        descId: 'Fotografi iklan AI fotorealistik dan karosel media sosial untuk properti glamping & eco-resort internasional seperti The Retreat on the Hill, Udoscape, On The Rocks, dan Bellfire in the Catskills.',
+        embedUrl: '',
+        driveUrl: 'https://drive.google.com/drive/folders/1dkt96GjUVjHHanY6P5pa0UG1E6vrAv-i?usp=sharing',
+        extraLinks: [
+          { label: 'The Retreat on the Hill', url: 'https://drive.google.com/drive/folders/1h86RT3-XLxTZXjhLVRe76cujl3F3NlFL?usp=sharing' },
+          { label: 'Udoscape Eco-Glamping', url: 'https://drive.google.com/drive/folders/1s0gkQOKrEFxhy_hYNbuy8FWKErduXU-E?usp=sharing' },
+          { label: 'On The Rocks Glamping', url: 'https://drive.google.com/drive/folders/1yS3OmA_LypawBp6dU85EAiYL_nnIZsLz?usp=sharing' }
+        ]
+      },
+      {
+        id: 'artisan-bakery-fnb',
+        category: 'commercial-visuals',
+        badgeEn: 'Artisan Bakery & F&B Campaign',
+        badgeId: 'Visual Komersial Bakery & Kafe',
+        format: 'Editorial Food & Packaging',
+        isFolderOnly: true,
+        titleEn: 'Artisan Bakeries & Specialty Coffee — AI Commercial Visuals',
+        titleId: 'Koleksi Visual Komersial Artisan Bakery, Patisserie & Kopi Spesialti',
+        descEn: 'Studio-grade F&B product visuals and editorial carousels produced for international bakeries and specialty roasters—including ROAST Speciality Coffee, The House of Cakes Dubai, Bake N More, Flo Viennoiserie, GRENA Patisserie, and Landrace Bakery.',
+        descId: 'Visual produk kuliner kelas studio dan karosel editorial untuk jaringan bakery & kedai kopi internasional seperti ROAST Speciality Coffee, The House of Cakes Dubai, Flo Viennoiserie, dan Landrace Bakery.',
+        embedUrl: '',
+        driveUrl: 'https://drive.google.com/drive/folders/1AgtuZnW_Mnn7obL96IZhJ-LAU2rnFIAf?usp=sharing',
+        extraLinks: [
+          { label: 'ROAST Speciality Coffee', url: 'https://drive.google.com/drive/folders/1WmzeKKP5acgVjAG24Ym0HVVwXFIA3EhP?usp=sharing' },
+          { label: 'The House of Cakes Dubai', url: 'https://drive.google.com/drive/folders/1VYVRpu4U6WoX0aVJnxdJhJHmUURQv_eI?usp=sharing' },
+          { label: 'Flo Viennoiserie', url: 'https://drive.google.com/drive/folders/1sZzfmF3p3a81C8vecTYSxbpGslGNAbT5?usp=sharing' }
+        ]
+      },
+      {
+        id: 'luxury-yachts-automotive',
+        category: 'commercial-visuals',
+        badgeEn: 'Luxury Yachts & Automotive PPF',
+        badgeId: 'Visual Komersial Yacht & Otomotif Mewah',
+        format: 'High-Gloss Commercial Suite',
+        isFolderOnly: true,
+        titleEn: 'Dubai Yacht Charters & Luxury Detailing — AI Visual Campaigns',
+        titleId: 'Kampanye Visual AI Yacht Charter & Detailing Mobil Mewah (Dubai & Australia)',
+        descEn: 'High-gloss commercial imagery for marine charters and supercar protection studios—including Marina Yachts, Luxury Sea Boats Charter, Sydney Harbour Exclusive, RMA PPF Dubai, and CARS STUDIO DETAILING.',
+        descId: 'Aset visual iklan beresolusi tinggi untuk penyewaan yacht mewah dan studio detailing supercar seperti Marina Yachts, Luxury Sea Boats Charter, RMA PPF Dubai, dan CARS STUDIO DETAILING.',
+        embedUrl: '',
+        driveUrl: 'https://drive.google.com/drive/folders/1lwFwDb0nwV_LjsydkPC5IFFfSBgcD88r?usp=sharing',
+        extraLinks: [
+          { label: 'RMA PPF Dubai', url: 'https://drive.google.com/drive/folders/1dzUBXKd_0fpnKMW1NE_3uW2FqeXu-RFL?usp=sharing' },
+          { label: 'Marina Yachts', url: 'https://drive.google.com/drive/folders/1pWJm0LqDWMRwc04-TkzZeKwr4WxQAE38?usp=sharing' },
+          { label: 'Sydney Harbour Exclusive', url: 'https://drive.google.com/drive/folders/1olsV8Yc_VZqcrexgWNxv3VGrCuOtlS-2?usp=sharing' }
+        ]
+      },
+      {
+        id: 'wellness-pilates-studios',
+        category: 'commercial-visuals',
+        badgeEn: 'Wellness, Pilates & Bathhouse',
+        badgeId: 'Visual Komersial Wellness & Studio Pilates',
+        format: 'Lifestyle Brand Visuals',
+        isFolderOnly: true,
+        titleEn: 'Boutique Wellness, Pilates & Nordic Bathhouses — Brand Visuals',
+        titleId: 'Visual Brand untuk Studio Pilates & Wellness Modern',
+        descEn: 'Serene, architectural lifestyle campaigns and social carousels tailored for boutique wellness brands—including Echo Pilates & Wellness, LIVE Pilates, Nowhere Baths, Sauna Bath House, and BE. Studios.',
+        descId: 'Kampanye visual gaya hidup arsitektural dan karosel brand untuk studio pilates dan wellness modern seperti Echo Pilates & Wellness, LIVE Pilates, Nowhere Baths, dan Sauna Bath House.',
+        embedUrl: '',
+        driveUrl: 'https://drive.google.com/drive/folders/1CoZSRV4JGtbmfz2xLrllctzkDAm6q4X8?usp=sharing',
+        extraLinks: [
+          { label: 'Echo Pilates & Wellness', url: 'https://drive.google.com/drive/folders/1q7aGJbCrwwA_5vkZBxtjt8DYRzpHKs0B?usp=sharing' },
+          { label: 'Nowhere Baths', url: 'https://drive.google.com/drive/folders/11woN-nyLT4r9EMpIKUUA4cYirTNhUuli?usp=sharing' },
+          { label: 'LIVE Pilates', url: 'https://drive.google.com/drive/folders/1ZMr9jbWUNpCiaTxDDQewj4xROqjS_2AT?usp=sharing' }
+        ]
+      },
+      {
+        id: 'kemenag-mqki',
+        category: 'national',
+        badgeEn: 'National Campaign',
+        badgeId: 'Kampanye Nasional',
+        format: '1920x1080 Full HD',
+        titleEn: 'Kemenag RI — MQKI Internasional 2025',
+        titleId: 'Kementerian Agama RI — Video Kampanye MQKI Internasional 2025',
+        descEn: 'Official 1920x1080 AI-assisted documentary and visual campaign film produced for the Ministry of Religious Affairs (Kemenag RI) international event.',
+        descId: 'Video dokumenter visual berbantuan AI resolusi Full HD untuk kampanye resmi acara internasional Kementerian Agama RI.',
+        embedUrl: 'https://drive.google.com/file/d/1-W6NCFvqUTgE09i9TgAx4JKS1N1cz7uL/preview',
+        driveUrl: 'https://drive.google.com/file/d/1-W6NCFvqUTgE09i9TgAx4JKS1N1cz7uL/view?usp=drivesdk',
+        extraLinks: []
+      },
+      {
+        id: 'parbi-opening',
+        category: 'national',
+        badgeEn: 'Event Visual & Cultural Opening',
+        badgeId: 'Visual Panggung & Acara Budaya',
+        format: 'Stage LED Visuals',
+        titleEn: 'Opening Acara PARBI & LED Screen Visuals (Tapanuli / Batak Narrative)',
+        titleId: 'Video Pembuka Acara PARBI & Visual Layar LED Budaya Batak',
+        descEn: 'Grand stage opening film and bespoke LED backdrop visuals ("Arga Do Bona Ni Pinasa") celebrating Tapanuli and Batak cultural heritage through generative AI.',
+        descId: 'Video pembuka panggung megah dan latar layar LED bertema budaya Tapanuli & Batak ("Arga Do Bona Ni Pinasa") yang digarap dengan AI.',
+        embedUrl: 'https://drive.google.com/file/d/1RFhkJRxg5doCp6Vw6Td3PqySvn-H0M0y/preview',
+        driveUrl: 'https://drive.google.com/file/d/1RFhkJRxg5doCp6Vw6Td3PqySvn-H0M0y/view?usp=drivesdk',
+        extraLinks: [
+          {
+            label: 'LED Screen: Arga Do Bona Ni Pinasa',
+            url: 'https://drive.google.com/file/d/1KDtfnv3mWGbyx4pkvMA98qJ9sah0keb9/view?usp=drivesdk'
+          }
+        ]
+      },
+      {
+        id: 'dramaningrat-series',
+        category: 'drama',
+        badgeEn: 'Vertical AI Drama Series',
+        badgeId: 'Serial Drama Vertikal AI',
+        format: '9:16 Instagram Series',
+        titleEn: 'Instagram Vertical AI Drama Series (@dramaningrat)',
+        titleId: 'Serial Drama Vertikal AI (@dramaningrat — Trusmi Group / Rumah Ningrat)',
+        descEn: 'Serialized social-first AI dramas including "Dena Si Pedangdut", "Selingkuh dari TKW", and "Gak Ada Kata Lain Selain Bangkit"—combining relatable Indonesian soap opera hooks with AI visuals.',
+        descId: 'Serial drama vertikal AI di Instagram dengan episode populer seperti "Dena Si Pedangdut" dan "Selingkuh dari TKW" yang memadukan alur cerita kuat dengan visual AI.',
+        embedUrl: 'https://drive.google.com/file/d/1xUjvevc_Q3yeph9sWEEKqmCzPh0h-yrp/preview',
+        driveUrl: 'https://drive.google.com/drive/folders/1swN7Wcmug69q6p-razOBNSzlTh7WP7dx',
+        extraLinks: [
+          {
+            label: 'Browse All @dramaningrat Episodes / Lihat Semua Episode',
+            url: 'https://drive.google.com/drive/folders/1swN7Wcmug69q6p-razOBNSzlTh7WP7dx'
+          }
+        ]
+      },
+      {
+        id: 'pewaris-hilang-4k',
+        category: 'drama',
+        badgeEn: 'Vertical AI Micro-Drama',
+        badgeId: 'Mikro-Drama AI 4K',
+        format: '4K Vertical Cinema',
+        titleEn: 'Pewaris Yang Hilang — AI Vertical Drama (4K)',
+        titleId: 'Pewaris Yang Hilang — Drama Vertikal AI Kualitas 4K',
+        descEn: 'High-resolution 4K vertical micro-drama demonstrating consistent AI character locking, dramatic lighting, and tight episodic pacing.',
+        descId: 'Produksi mikro-drama vertikal resolusi 4K yang menampilkan konsistensi wajah karakter AI, pencahayaan sinematik, dan tempo cerita yang padat.',
+        embedUrl: 'https://drive.google.com/file/d/19rU-z1Cy50_3xaZuV1GtIC16NXiL9lbF/preview',
+        driveUrl: 'https://drive.google.com/file/d/19rU-z1Cy50_3xaZuV1GtIC16NXiL9lbF/view?usp=drivesdk',
+        extraLinks: []
+      },
+      {
+        id: 'ultraman-parody',
+        category: 'parody',
+        badgeEn: 'AI Comedy & Action Series',
+        badgeId: 'Serial Komedi & Aksi AI',
+        format: 'Episodic AI Series',
+        titleEn: 'Ultraman Lokal Parody Series (Ep. 3 & Ep. 4)',
+        titleId: 'Serial Parodi Ultraman Lokal (Episode 3 & Episode 4)',
+        descEn: 'Viral-style local tokusatsu parody blending Indonesian everyday humor with AI-generated giant hero action sequences and visual effects.',
+        descId: 'Parodi pahlawan super bergaya lokal yang memadukan komedi keseharian Indonesia dengan efek aksi raksasa buatan AI.',
+        embedUrl: 'https://drive.google.com/file/d/1aBx7W3rA2fqtNEwfF5D05RdahwqG32ak/preview',
+        driveUrl: 'https://drive.google.com/file/d/1aBx7W3rA2fqtNEwfF5D05RdahwqG32ak/view?usp=drivesdk',
+        extraLinks: []
+      },
+      {
+        id: 'tiktok-affiliate-commercials',
+        category: 'commercial',
+        badgeEn: 'Commercial & TikTok Affiliate AI',
+        badgeId: 'Iklan Produk & TikTok Affiliate AI',
+        format: '9:16 Direct-Response Ads',
+        titleEn: 'AI Product & Fashion Commercials (TikTok Affiliate)',
+        titleId: 'Video Iklan Produk & Fashion AI untuk TikTok Affiliate',
+        descEn: 'Conversion-focused vertical product and fashion showcases generated with AI models and environments—built for rapid e-commerce testing.',
+        descId: 'Video promosi produk dan fashion menggunakan model serta latar buatan AI yang dirancang khusus untuk meningkatkan penjualan e-commerce.',
+        embedUrl: 'https://drive.google.com/file/d/1X1tyoVlAKrRV-oBov2w13rkHY9CHIMX1/preview',
+        driveUrl: 'https://drive.google.com/drive/folders/1bpKrEbiCZ7Z3Oj3Qrdoqa4Vk6p9_8cs8',
+        extraLinks: [
+          {
+            label: 'Open Full Commercials Folder / Buka Folder Iklan Lengkap',
+            url: 'https://drive.google.com/drive/folders/1bpKrEbiCZ7Z3Oj3Qrdoqa4Vk6p9_8cs8'
+          }
+        ]
+      }
+    ];
+
+    const worksGrid = document.getElementById('worksGrid');
+    const filterButtons = document.querySelectorAll('.cat-btn');
+    const videoModal = document.getElementById('videoModal');
+    const driveIframe = document.getElementById('driveIframe');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    function renderWorks(selectedCategory = 'all') {
+      const list = selectedCategory === 'all'
+        ? aiWorks
+        : aiWorks.filter(item => item.category === selectedCategory);
+
+      worksGrid.innerHTML = list.map((work, idx) => {
+        const numLabel = String(idx + 1).padStart(2, '0');
+        const primaryAction = work.isFolderOnly
+          ? `<a href="${work.driveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white font-bold text-xs tracking-wide transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" />
+              </svg>
+              <span>Explore Gallery / Buka Galeri Drive</span>
+            </a>`
+          : `<button type="button" data-open-id="${work.id}" class="open-preview-btn inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-offwhite text-obsidian hover:bg-violet-500 hover:text-white font-bold text-xs tracking-wide transition-all">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              <span>Watch Preview / Tonton Video</span>
+            </button>`;
+
+        const subLinksHtml = (work.isFolderOnly && work.extraLinks && work.extraLinks.length > 0)
+          ? `<div class="flex flex-wrap gap-1.5 mb-6">
+              ${work.extraLinks.map(link => `
+                <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-violet-500/10 hover:bg-violet-500/20 text-violet-300 border border-violet-500/25 text-[11px] font-medium transition-colors">
+                  <span>${link.label}</span>
+                  <span>&nearr;</span>
+                </a>
+              `).join('')}
+            </div>`
+          : '';
+
+        return `
+        <article class="work-card rounded-2xl bg-charcoal/95 border border-white/[0.08] p-6 sm:p-8 flex flex-col justify-between group">
+          <div>
+            <!-- Top Badge & Format -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <div class="flex items-center gap-2">
+                <span class="font-serif italic text-lg text-amber-400">${numLabel}</span>
+                <span class="w-1 h-1 rounded-full bg-white/20"></span>
+                <span class="text-xs font-semibold text-violet-300">
+                  ${work.badgeEn} <span class="text-zincSubtle font-normal">/ ${work.badgeId}</span>
+                </span>
+              </div>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-medium bg-white/[0.04] text-zincMuted border border-white/10">
+                ${work.format}
+              </span>
+            </div>
+
+            <!-- Bilingual Title -->
+            <h3 class="text-xl sm:text-2xl font-bold text-offwhite group-hover:text-violet-300 transition-colors leading-snug">
+              ${work.titleEn}
+            </h3>
+            <p class="text-sm font-medium text-amber-400/90 mt-1 mb-4">
+              ${work.titleId}
+            </p>
+
+            <!-- Bilingual Description -->
+            <div class="space-y-2.5 mb-6">
+              <p class="text-sm text-offwhite/85 leading-relaxed">
+                ${work.descEn}
+              </p>
+              <p class="text-xs sm:text-sm text-zincMuted leading-relaxed">
+                ${work.descId}
+              </p>
+            </div>
+
+            ${subLinksHtml}
+          </div>
+
+          <!-- Action Bar -->
+          <div class="pt-5 border-t border-white/[0.08] flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            ${primaryAction}
+
+            <a href="${work.driveUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] text-zincMuted hover:text-offwhite border border-white/10 text-xs font-semibold transition-all">
+              <span>Google Drive</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+              </svg>
+            </a>
+          </div>
+        </article>
+      `;
+      }).join('');
+
+      document.querySelectorAll('.open-preview-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const workId = btn.getAttribute('data-open-id');
+          openVideoModal(workId);
+        });
+      });
+    }
+
+    // Category Filter Handling
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('active', 'bg-offwhite', 'text-obsidian', 'border-offwhite');
+          b.classList.add('bg-white/[0.04]', 'text-zincMuted', 'border-white/10');
+        });
+        button.classList.add('active', 'bg-offwhite', 'text-obsidian', 'border-offwhite');
+        button.classList.remove('bg-white/[0.04]', 'text-zincMuted', 'border-white/10');
+
+        renderWorks(button.getAttribute('data-category'));
+      });
+    });
+
+    // Modal Open / Close
+    function openVideoModal(workId) {
+      const work = aiWorks.find(item => item.id === workId);
+      if (!work) return;
+
+      document.getElementById('modalBadge').textContent = `${work.badgeEn} / ${work.badgeId}`;
+      document.getElementById('modalTitleEn').textContent = work.titleEn;
+      document.getElementById('modalTitleId').textContent = work.titleId;
+      document.getElementById('modalDescEn').textContent = work.descEn;
+      document.getElementById('modalDescId').textContent = work.descId;
+      document.getElementById('modalDriveBtn').href = work.driveUrl;
+      driveIframe.src = work.embedUrl;
+
+      const extraContainer = document.getElementById('modalExtraLinks');
+      if (work.extraLinks && work.extraLinks.length > 0) {
+        extraContainer.innerHTML = work.extraLinks.map(link => `
+          <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-violet-500/15 hover:bg-violet-500/25 text-violet-300 border border-violet-500/30 text-xs font-semibold transition-all">
+            <span>${link.label}</span>
+            <span>&nearr;</span>
+          </a>
+        `).join('');
+        extraContainer.classList.remove('hidden');
+        extraContainer.classList.add('flex');
+      } else {
+        extraContainer.innerHTML = '';
+        extraContainer.classList.add('hidden');
+        extraContainer.classList.remove('flex');
+      }
+
+      videoModal.classList.remove('hidden');
+      videoModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModal() {
+      videoModal.classList.add('hidden');
+      videoModal.classList.remove('flex');
+      driveIframe.src = '';
+      document.body.style.overflow = '';
+    }
+
+    closeModalBtn.addEventListener('click', closeVideoModal);
+    videoModal.addEventListener('click', (e) => {
+      if (e.target === videoModal) closeVideoModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !videoModal.classList.contains('hidden')) {
+        closeVideoModal();
+      }
+    });
+
+    // Copy Link Button
+    const copyLinkBtn = document.getElementById('copyLinkBtn');
+    const copyLinkLabel = document.getElementById('copyLinkLabel');
+    const copyToast = document.getElementById('copyToast');
+
+    copyLinkBtn.addEventListener('click', () => {
+      const tempInput = document.createElement('input');
+      tempInput.value = window.location.href;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        copyLinkLabel.textContent = 'Copied';
+        copyToast.classList.remove('hidden');
+        copyToast.classList.add('flex');
+        setTimeout(() => {
+          copyLinkLabel.textContent = 'Copy Link';
+          copyToast.classList.add('hidden');
+          copyToast.classList.remove('flex');
+        }, 2400);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderWorks('all');
+    });
+  </script>
+</body>
+</html>
